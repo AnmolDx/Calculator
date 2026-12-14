@@ -37,11 +37,11 @@ function playVid() {
 function operate(previous, current, operator) {
     if (current == "0" && operator == "/") {
         specialMsg.play()
-        result.textContent = "Buckle UP!!"
+        result.textContent = "Ohh didn't expect that"
 
-        setTimeout(() => {
-            playVid()
-        }, 3200);
+        //setTimeout(() => {
+            //playVid()
+        //}, 3200);
 
     } else {
         result.textContent = ""
